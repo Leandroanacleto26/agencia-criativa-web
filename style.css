@@ -1,0 +1,91 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+
+body {
+font-family: Arial, Helvetica, sans-serif;
+color: #26103a;
+background-color: #128522;
+}
+
+
+.header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 1rem 2rem;
+background: #111;
+color: #07b340;
+}
+
+
+.menu {
+display: flex;
+gap: 1.5rem;
+list-style: none;
+}
+
+
+.menu a {
+color: #128522;
+text-decoration: none;
+}
+
+
+.home {
+height: 60vh;
+background: linear-gradient(135deg, #4f46e5, #9333ea);
+color: rgba(166, 197, 30, 0.959);
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+text-align: center;
+}
+
+
+section {
+padding: 4rem 2rem;
+}
+
+
+.servicos-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+gap: 1rem;
+}
+
+
+.card {
+background: #b41111;
+padding: 2rem;
+text-align: center;
+border-radius: 8px;
+}
+
+
+.formulario {
+max-width: 400px;
+margin: auto;
+display: flex;
+flex-direction: column;
+gap: 1rem;
+}
+
+
+.footer {
+background: #111;
+color: #8f0d0d;
+text-align: center;
+padding: 1rem;
+}
+
+
+@media (max-width: 768px) {
+.menu {
+flex-direction: column;
+}
+}
